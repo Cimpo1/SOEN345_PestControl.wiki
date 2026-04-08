@@ -8,6 +8,7 @@ Here are the lists of recordings for acceptance tests:
 -[AT-3](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐3%5D-Login-(US‐1.3))
 ### EPIC-2
 -[AT-5](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐5%5D-Search-Event-Title-(US‐2.2))
+
 -[AT-7](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐7%5D-Specific-Event-Page-(US‐2.4))
 ### EPIC-3
 ### EPIC-4
