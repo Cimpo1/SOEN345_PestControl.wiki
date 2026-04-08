@@ -5,7 +5,7 @@ Here are the lists of recordings for acceptance tests:
 
 -[AT-2](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐2%5D-Register-with-phone-number-(US‐1.2))
 
--[AT-3](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐3%5D-Login-(US‐1.3))5
+-[AT-3](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐3%5D-Login-(US‐1.3))
 ### EPIC-2
 ### EPIC-3
 ### EPIC-4
