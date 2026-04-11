@@ -9,6 +9,8 @@ Here are the lists of recordings for acceptance tests:
 ### US-2
 -[AT-5](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐5%5D-Search-Event-Title-(US‐2.2))
 
+-[AT-6](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐6%5D-Filter-Event-(US‐2.3))
+
 -[AT-7](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐7%5D-Specific-Event-Page-(US‐2.4))
 ### US-3
 -[AT-8](https://github.com/Cimpo1/SOEN345_PestControl/issues/39)
