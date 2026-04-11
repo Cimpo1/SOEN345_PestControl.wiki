@@ -1,24 +1,26 @@
 Welcome to the SOEN345_PestControl wiki!
 Here are the lists of recordings for acceptance tests:
-### EPIC-1
+### US-1
 -[AT-1](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐1%5D-Register-with-email-(US‐1.1))
 
 -[AT-2](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐2%5D-Register-with-phone-number-(US‐1.2))
 
 -[AT-3](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐3%5D-Login-(US‐1.3))
-### EPIC-2
+### US-2
 -[AT-5](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐5%5D-Search-Event-Title-(US‐2.2))
 
 -[AT-7](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐7%5D-Specific-Event-Page-(US‐2.4))
-### EPIC-3
+### US-3
 -[AT-8](https://github.com/Cimpo1/SOEN345_PestControl/issues/39)
 
 -[AT-9](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐9%5D--Reserve-an-Event-(US‐3.2))
-### EPIC-4
+
+-[AT-11](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐11%5D-Passed-Events-(US‐3.4))
+### US-4
 -[AT-12](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐12%5D-Registration-Confirmation-(US‐4.1))
 
 -[AT-13](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐13%5D-Cancellation-Confirmation-(US‐4.2))
-### EPIC-5
+### US-5
 -[AT-15](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐15%5D-Event-Creation-(US‐5.2))
 
 -[AT-16](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐16%5D-Event-Editing-(US‐5.3))
