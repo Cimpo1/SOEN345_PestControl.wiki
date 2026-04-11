@@ -20,5 +20,8 @@ Here are the lists of recordings for acceptance tests:
 -[AT-13](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐13%5D-Cancellation-Confirmation-(US‐4.2))
 ### EPIC-5
 -[AT-15](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐15%5D-Event-Creation-(US‐5.2))
+
 -[AT-16](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐16%5D-Event-Editing-(US‐5.3))
+
+-[AT-17](https://github.com/Cimpo1/SOEN345_PestControl/wiki/%5BAT‐17%5D-Event-Cancellation-(Administrator)-(US‐5.4))
 
